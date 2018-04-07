@@ -20,7 +20,7 @@ Design rational governs purpose and usage, removes subjectivity and reduces fric
 ### Visual language
 Defined use of colour, shape, type, icons, space, and motion.
 
-Style forms the foundations for components in your design system integral role in expressing the personality of your brand.
+Style form the foundations for components in your design system and play an integral role in expressing the personality of your brand.
 
 ### Components
 Collection of interface building blocks that create portions of reusable code
@@ -29,10 +29,11 @@ Component-based development reduces technical overhead by making code reusable.
 
 ### Inclusive design 
 
-implementing accessibility design at the component level compliance		
+Implementing accessibility design at the component level helps make it become part of the solution and not an afterthought or add-on. This can increase AA standards and help design meet criteria & compliance.		
 
 ### Summary 
 
-Design system unites a product, with a systematical approach to designing solutions to bespoke areas  without decisions become arbitrary and difficult to critique.
-To create alignment within teams, there must be one shared source of truth that documents all aspects of the system including the components, guidelines, and UX best practices.
-Help socialise design thought-out combines and organisations. Reduce design and technical debt that overtime becomes overabundance of non-reusable and inconsistent	
+Using a design system helps unite a product, with a systematical approach to designing.
+To create alignment within teams, there must be one shared source of truth that documents all aspects of the system including the components, guidelines, and UX best practices, Without decisions, become arbitrary and difficult to critique.
+
+Design systems can help socialise user experience and design decisions throughout companies and organisations and in tangent reduce the overabundance of design and technical debt of non-reusable and inconsistent components. 
