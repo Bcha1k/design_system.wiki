@@ -1,6 +1,6 @@
 ### Overview
  
-A collection of `reusable UI` components & design standards.
+A collection of reusable UI components & design standards.
 
 Reusable components speed up design delivery, reduces inconsistencies & help designs scale.
 
