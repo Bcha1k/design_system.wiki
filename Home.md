@@ -33,6 +33,8 @@ implementing accessibility design at the component level compliance
 
 ## Summary 
 
+### Sub-header
+
 Design system unites a product, with a systematical approach to designing solutions to bespoke areas  without decisions become arbitrary and difficult to critique.
 To create alignment within teams, there must be one shared source of truth that documents all aspects of the system including the components, guidelines, and UX best practices.
 Help socialise design thought-out combines and organisations. Reduce design and technical debt that overtime becomes overabundance of non-reusable and inconsistent	
