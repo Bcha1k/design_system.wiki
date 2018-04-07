@@ -1,4 +1,4 @@
-## # Design system 
+## Design system 
 
 A collection of reusable UI components & design standards.
 
