@@ -1,4 +1,4 @@
-# Design system 
+## # Design system 
 
 A collection of reusable UI components & design standards.
 
@@ -8,7 +8,7 @@ Reusable components speed up design delivery, reduces inconsistencies & help des
 * Multiple locations
 * Multiple platforms
 
-## Design Standards 
+### Design Standards 
 Defined rational and research behind design decisions.
 
 Design rational governs purpose and usage, removes subjectivity and reduces friction or confusion.
@@ -17,23 +17,21 @@ Design rational governs purpose and usage, removes subjectivity and reduces fric
 * Accessibility requirements
 * File structure
 
-## Visual language
+### Visual language
 Defined use of colour, shape, type, icons, space, and motion.
 
 Style forms the foundations for components in your design system integral role in expressing the personality of your brand.
 
-## Components
+### Components
 Collection of interface building blocks that create portions of reusable code
 
 Component-based development reduces technical overhead by making code reusable.
 
-## Inclusive design 
+### Inclusive design 
 
 implementing accessibility design at the component level compliance		
 
-## Summary 
-
-### Sub-header
+### Summary 
 
 Design system unites a product, with a systematical approach to designing solutions to bespoke areas  without decisions become arbitrary and difficult to critique.
 To create alignment within teams, there must be one shared source of truth that documents all aspects of the system including the components, guidelines, and UX best practices.
