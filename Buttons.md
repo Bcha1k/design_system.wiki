@@ -1,13 +1,5 @@
 # Primary Button
 
-`boarder radius 12px;</br>
-font-family: Sofia;
-font-weight: 700;
-font-size: 18;
-letter-spacing: -0.2px;
-text-align: center;
-color: White;`
-
 ### Objective
 Provide a clear point of action.
 
@@ -26,3 +18,13 @@ Provide a clear point of action.
 * Tappable
 * Hover state
 * Focus state
+
+### Mark Up
+
+boarder radius `12px`
+font-family: Sofia;
+font-weight: 700;
+font-size: 18;
+letter-spacing: -0.2px;
+text-align: center;
+color: White;`
