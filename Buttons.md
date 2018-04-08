@@ -1,6 +1,6 @@
 # Primary Button
 
-`boarder radius 12px;
+`boarder radius 12px;</br>
 font-family: Sofia;
 font-weight: 700;
 font-size: 18;
