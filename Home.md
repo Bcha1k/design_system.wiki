@@ -37,26 +37,3 @@ Using a design system helps unite a product, with a systematical approach to des
 To create alignment within teams, there must be one shared source of truth that documents all aspects of the system including the components, guidelines, and UX best practices, Without decisions, become arbitrary and difficult to critique.
 
 Design systems can help socialise user experience and design decisions throughout companies and organisations and in tangent reduce the overabundance of design and technical debt of non-reusable and inconsistent components. 
-
-
-
-
-
-### Objective
-Provide a clear point of action.
-
-### Key Result
-* Can be quickly identified as the most important action.
-* Encourages users to tap
-
-### Principles
-* Most important action
-* Only displayed once per screen
-* A concise label indicating the desired outcome.
-* A shot label, should be one word
-* Used white backgrounds
-
-### Interactions
-* Tappable
-* Hover state
-* Focus state
