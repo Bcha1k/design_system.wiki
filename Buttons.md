@@ -1,4 +1,12 @@
-#Primary Button
+# Primary Button
+
+`boarder radius 12px;
+font-family: Sofia;
+font-weight: 700;
+font-size: 18;
+letter-spacing: -0.2px;
+text-align: center;
+color: White;`
 
 ### Objective
 Provide a clear point of action.
