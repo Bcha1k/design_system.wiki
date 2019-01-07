@@ -30,10 +30,10 @@ Provide a clear point of action.
 * `color: White;`
 
 #### Active
-* 'background: #13324F'
+* `background: #13324F`
 
 #### Inactive
-* 'background: #E9EBEC'
+* `background: #E9EBEC`
 
 #### Inactive
-* 'background: #25CCF7'
+* `background: #25CCF7`
