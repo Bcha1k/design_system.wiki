@@ -1,7 +1,11 @@
+# Buttons 
+
+Buttons can be used to trigger an action, navigate a user to a location or reveal content.
+
 # Primary Button
 
 ### Objective
-Provide a clear point of action.
+Provide a clear point of action. 
 
 ### Key Result
 * Can be quickly identified as the most important action.
