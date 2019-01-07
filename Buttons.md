@@ -35,5 +35,5 @@ Provide a clear point of action.
 #### Inactive
 * `background: #E9EBEC`
 
-#### Inactive
+#### Presed
 * `background: #25CCF7`
