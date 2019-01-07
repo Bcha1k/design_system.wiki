@@ -10,9 +10,9 @@ Provide a clear point of action.
 ### Principles
 * Most important action
 * Only displayed once per screen
-* A concise label indicating the desired outcome.
-* A shot label, should be one word
-* Used white backgrounds
+* A short, concise label indicating the desired outcome.
+* Fixed hight, Variable length
+* Used on light backgrounds
 
 ### Interactions
 * Tappable
