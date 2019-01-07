@@ -7,7 +7,7 @@ Buttons can be used to trigger an action, navigate a user to a location or revea
 ### Objective
 Provide a clear point of action. 
 
-### Key Result
+### Result
 * Can be quickly identified as the most important action.
 * Encourages users to tap
 
@@ -20,11 +20,8 @@ Provide a clear point of action.
 
 ### Interactions
 * Tappable
-* Hover state
-* Focus state
 
 ### Mark Up
-
 * `boarder radius 12px`
 * `font-family: Sofia;`
 * `font-weight: 700;`
