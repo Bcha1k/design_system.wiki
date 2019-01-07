@@ -37,3 +37,5 @@ Provide a clear point of action.
 
 #### Presed
 * `background: #25CCF7`
+
+# Secondary Button
