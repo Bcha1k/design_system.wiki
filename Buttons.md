@@ -38,7 +38,11 @@ Provide a clear point of action.
 #### Presed
 * `background: #25CCF7`
 
-
-***
-
 # Secondary Button
+
+### Objective
+Provide a clear point of action.
+
+### Key Result
+* Can be quickly identified as the most important action.
+* Encourages users to tap
