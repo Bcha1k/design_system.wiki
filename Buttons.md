@@ -28,3 +28,12 @@ Provide a clear point of action.
 * `letter-spacing: -0.2px;`
 * `text-align: center;`
 * `color: White;`
+
+#### Active
+* 'background: #13324F'
+
+#### Inactive
+* 'background: #E9EBEC'
+
+#### Inactive
+* 'background: #25CCF7'
